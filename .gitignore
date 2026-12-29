@@ -1,0 +1,83 @@
+# ==========================================
+# Secrets & API Keys
+# ==========================================
+.env
+.env.*
+!.env.example
+local.properties
+**/local.properties
+Secrets.xcconfig
+**/Secrets.xcconfig
+secrets.properties
+**/secrets.properties
+*.keystore
+*.jks
+google-services.json
+
+# ==========================================
+# Android / Gradle / IntelliJ
+# ==========================================
+*.iml
+.gradle/
+**/.gradle/
+.idea/
+**/.idea/
+build/
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+.kotlin/
+.navigation/
+
+# ==========================================
+# iOS / Xcode / Swift
+# ==========================================
+.DS_Store
+**/.DS_Store
+xcuserdata/
+**/xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+build/
+DerivedData/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+*.moved-aside
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+*.xcuserstate
+timeline.xctimeline
+playground.xcworkspace
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Packages/
+Package.pins
+
+# CocoaPods / Carthage
+# Pods/
+Carthage/Build/
+
+# ==========================================
+# OS & Editors
+# ==========================================
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+.vscode/
